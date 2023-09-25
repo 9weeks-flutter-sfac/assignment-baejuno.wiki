@@ -1,6 +1,6 @@
 ## 6일차 과제
 
-과제 1. 기존 연락처 앱 리팩토링
+# 과제 1. 기존 연락처 앱 리팩토링
 # **Requirements**
 
 - 스크린 제외 두 페이지가 존재합니다.
@@ -18,7 +18,7 @@
 
 <img src="https://github.com/9weeks-flutter-sfac/assignment-baejuno/assets/109403631/f989da0e-548f-44a7-9da0-b8aa038289bc">
 
-과제 2.
+# 과제 2.
 **주어진 데이터를 활용하여 제시되는 결과를 만드는 코드를 작성하시오.** 
 
 **(4-1과 4-2는 페이지 전환이 되도록 만드시오)**
@@ -41,7 +41,7 @@ width : [수*2], height: 24 만큼의 크기를 가진 Container를 100개를 �
 ## **결과물**
 <img src="https://github.com/9weeks-flutter-sfac/assignment-baejuno/assets/109403631/0ba58737-921a-4178-bc02-1d58c7f56742">
 
-과제 3. 키오스크 앱 업그레이드 리팩토링
+# 과제 3. 키오스크 앱 업그레이드 리팩토링
 
 # Requirements
 
