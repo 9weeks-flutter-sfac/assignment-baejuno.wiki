@@ -6,3 +6,4 @@
 * [Day-5](https://github.com/9weeks-flutter-sfac/assignment-baejuno/wiki/Assignment%E2%80%90Day%E2%80%905)
 * [Day-6](https://github.com/9weeks-flutter-sfac/assignment-baejuno/wiki/Assignment%E2%80%90Day%E2%80%906)
 * [Day-7](https://github.com/9weeks-flutter-sfac/assignment-baejuno/wiki/Assignment%E2%80%90Day%E2%80%907)
+* [Day-8](https://github.com/9weeks-flutter-sfac/assignment-baejuno/wiki/Assignment%E2%80%90Day%E2%80%908)
