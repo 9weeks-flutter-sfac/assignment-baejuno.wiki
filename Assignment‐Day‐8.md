@@ -1,6 +1,6 @@
 ## 8일차 과제
 
-# 과제 1. 비동기 통신 화면 구현하
+# 과제 1. 비동기 통신 화면 구현하기
 # **Requirements**
 - 다음의 URL에 데이터를 요청하여 문제를 해결합니다.
     - [https://sniperfactory.com/sfac/http_day16_dogs](https://sfacassignment-default-rtdb.firebaseio.com/.json)
