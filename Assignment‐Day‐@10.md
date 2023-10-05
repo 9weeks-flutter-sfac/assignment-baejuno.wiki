@@ -2,7 +2,7 @@
 
 # 과제 1. 포토네컷 제
 # **Requirements**
-- **패키지 image_picker를 활용하여 다음의 UI를 만들어주세요.**
+- **제공되는 패키지 secrets_cat_sdk를 활용하여 다음의 기대 결과물을 따라 만드세요.**
 - 피그마 링크(참고)
     - https://www.figma.com/file/0S0wzhrJqzYz4wIUmi1QJf/SniperFactory?type=design&node-id=151-2&mode=design&t=CD7cWLAJMOhtXNT7-0
 - **Requirements**
