@@ -18,4 +18,7 @@
 - 이 때 제작하는 Class 명은 자유입니다.
 - 받아온 네트워크 데이터를 Class에 적용시키고 플러터를 사용하여 다음의 화면을 제작합니다.
 
+<img width="185" alt="20231010_173556" src="https://github.com/9weeks-flutter-sfac/assignment-baejuno/assets/109403631/8da630f5-7892-4745-811c-122d53d6066a">
+
+
 
